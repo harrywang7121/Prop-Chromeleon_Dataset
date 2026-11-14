@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these research materials, please cite the associated DIS 2026 paper below."
+type: dataset
+title: "Prop-Chromeleon: Generation Results and Review Interface"
+authors:
+  - family-names: "Wang"
+    given-names: "Haoyu"
+  - family-names: "Zhu"
+    given-names: "Fengyuan"
+  - family-names: "Huang"
+    given-names: "Bingjian"
+  - family-names: "Wang"
+    given-names: "Zhecheng"
+  - family-names: "Sidenmark"
+    given-names: "Ludwig"
+url: "https://github.com/harrywang7121/Prop-Chromeleon_Dataset"
+preferred-citation:
+  type: conference-paper
+  title: "Prop-Chromeleon: Adaptive Haptic Props in Mixed Reality through Generative Artificial Intelligence"
+  authors:
+    - family-names: "Wang"
+      given-names: "Haoyu"
+    - family-names: "Zhu"
+      given-names: "Fengyuan"
+    - family-names: "Huang"
+      given-names: "Bingjian"
+    - family-names: "Wang"
+      given-names: "Zhecheng"
+    - family-names: "Sidenmark"
+      given-names: "Ludwig"
+  collection-title: "Proceedings of the 2026 Designing Interactive Systems Conference"
+  year: 2026
+  start: 3074
+  end: 3088
+  doi: "10.1145/3800645.3812978"
+  url: "https://doi.org/10.1145/3800645.3812978"
