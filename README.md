@@ -4,6 +4,12 @@ Research materials accompanying *Prop-Chromeleon: Adaptive Haptic Props in Mixed
 
 [Paper](https://doi.org/10.1145/3800645.3812978) · [Project](https://haoyu-wang.me/Haptic) · [arXiv](https://arxiv.org/abs/2605.00804)
 
+## Preview one object, two prompts
+
+Start with [the same reference object (000)](000/rendered_pic.png), then compare the two generated outputs: [Spaceship](000/Spaceship/0/render.mp4) and [Dragon](000/Dragon/0/render.mp4). Open the files directly on GitHub without cloning the dataset.
+
+These videos show generation results, not live headset tracking. See [Scope and reuse](#scope-and-reuse) for what the release covers.
+
 ## What is included?
 
 This repository provides rendered images, videos, a prompt manifest, and a browser-based interface for reviewing generated outputs. It supports inspection of prompt fidelity in shape-aware generation for passive haptic props in mixed reality. It is not a complete reproduction package for the MR system.
